@@ -1,0 +1,19 @@
+# Sanal ortamlar
+.venv/
+.venv-edu/
+.venv-oyun/
+venv/
+env/
+
+# Jupyter Notebook geçici kayıt dosyaları
+.ipynb_checkpoints/
+
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code ve işletim sistemi kalıntıları
+.vscode/
+.DS_Store
+Thumbs.db
